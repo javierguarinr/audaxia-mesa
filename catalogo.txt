@@ -1,0 +1,587 @@
+===========================================================
+[TORRE_IDENTIDAD: AUDAXIA - ARQUITECTURA FINANCIERA EMPRESARIAL]
+===========================================================
+- Nombre del servicio: Arquitectura Financiera Empresarial.
+- Empresa: Audaxia.
+- Tipo de documento: Documento estratégico del servicio, modelos, fases y tickets.
+- Versión: Versión de trabajo.
+- Categoría del servicio: Consultoría financiera empresarial, diagnóstico financiero, modelación financiera y acompañamiento estratégico.
+
+Descripción:
+Arquitectura Financiera Empresarial es un sistema de diagnóstico, modelación financiera y acompañamiento estratégico que ayuda a empresarios que ya venden a entender si su empresa realmente es rentable, cuánto necesitan vender para sostenerla, qué productos o servicios generan utilidad, dónde se fuga el dinero y qué decisiones deben tomar para crecer con estructura.
+
+Tesis central:
+No se vende un modelo financiero; se vende una forma de leer la empresa en números reales para decidir mejor, recuperar rentabilidad y construir una estructura menos dependiente del dueño.
+
+Promesa general:
+En 90 días el empresario obtiene una lectura financiera clara de su empresa, con un modelo construido sobre sus datos reales y una ruta concreta de decisiones sobre precios, costos, gastos, nómina, inventarios, deuda, rentabilidad y crecimiento.
+
+Promesa de avance en 30 días:
+En los primeros 30 días el empresario puede saber si su empresa es viable, cuánto debe vender para no perder dinero y si necesita crecer, ajustar o reestructurarse antes de seguir operando por intuición.
+
+Propósito:
+Ayudar a empresarios que ya tienen ventas, equipo y operación activa a dejar de tomar decisiones financieras por intuición y empezar a dirigir su empresa con números reales, estructura, rentabilidad y criterio estratégico.
+
+ADN del servicio:
+- Diagnóstico financiero real.
+- Modelación basada en datos de la empresa.
+- Lectura estratégica para la toma de decisiones.
+- Rentabilidad, orden y estructura.
+- Menor dependencia del dueño.
+- Dirección financiera práctica para empresarios.
+
+
+===========================================================
+[TORRE_CLIENTE_IDEAL: PERFIL DEL EMPRESARIO]
+===========================================================
+Cliente ideal:
+El cliente ideal es un empresario operativo, dueño o socio de una empresa que ya vende, tiene equipo, clientes, costos, gastos fijos y presión mensual, pero no tiene dirección financiera real.
+
+Variable: Rol
+Respuesta:
+Dueño, socio fundador, gerente general o profesional que creó empresa.
+
+Variable: Edad
+Respuesta:
+35 a 52 años.
+
+Variable: Tipo de empresa
+Respuesta:
+Clínicas odontológicas, clínicas estéticas, IPS, restaurantes, servicios profesionales, empresas de producción pequeña o mediana y negocios con inventario, nómina y costos variables.
+
+Variable: Facturación ideal
+Respuesta:
+Entre $50M y $300M COP mensuales.
+
+Rango más atractivo para iniciar:
+Entre $70M y $200M COP mensuales.
+
+Dolor principal:
+El empresario vende, pero no sabe realmente cuánto gana ni qué decisiones tomar para crecer con rentabilidad.
+
+Frase mental del cliente:
+“Tengo empresa, vendo y me muevo mucho, pero no tengo la tranquilidad de saber si todo este esfuerzo realmente está construyendo utilidad, patrimonio y libertad”.
+
+
+===========================================================
+[TORRE_PROBLEMAS: PROBLEMAS MADRE QUE RESUELVE LA CONSULTORÍA]
+===========================================================
+
+1. Claridad financiera
+Qué significa:
+El empresario vende, pero no entiende realmente cuánto gana, cuánto necesita vender o qué tan viable es su empresa.
+
+Ángulos de comunicación:
+- Falsa rentabilidad.
+- Punto de equilibrio y viabilidad.
+- Decisiones a ciegas.
+- Productos que engañan.
+- Ventas sin lectura financiera real.
+
+2. Estructura de rentabilidad
+Qué significa:
+La empresa tiene ingresos, pero su estructura de costos, gastos, precios, nómina, inventarios o deuda no permite conservar utilidad.
+
+Ángulos de comunicación:
+- Costos y gastos que drenan utilidad.
+- Precios sin estrategia.
+- Nómina y capacidad instalada.
+- Inversiones sin retorno claro.
+- Inventario mal gestionado.
+- Deuda que presiona la operación.
+
+3. Libertad del empresario
+Qué significa:
+La empresa depende demasiado del dueño, quien trabaja mucho, decide todo y no logra construir una estructura que funcione sin él.
+
+Ángulos de comunicación:
+- Empresa dependiente del dueño.
+- Delegación sin números.
+- Gerente bombero.
+- Dueño sin libertad real.
+- Control excesivo por falta de estructura financiera.
+
+
+===========================================================
+[TORRE_ACTIVOS_INTERNOS: SISTEMA DE TRABAJO]
+===========================================================
+
+Activo 1: Guía de 30 días
+Descripción:
+La guía de 30 días no debe presentarse como un libro aislado, sino como un sistema de preparación, diagnóstico y recolección de información.
+
+Función:
+Ordenar al empresario antes de la modelación financiera, activar disciplina, recoger datos y filtrar clientes comprometidos.
+
+Incluye:
+- Autoconocimiento y objetivos del empresario.
+- Ventas históricas por producto o servicio.
+- Costeo inicial.
+- Organigrama y nómina.
+- Gastos fijos.
+- Deudas y obligaciones.
+- Separación de finanzas personales y empresariales.
+- Reflexiones de mentalidad empresarial y relación con el dinero.
+
+Activo 2: Modelo financiero interno
+Descripción:
+Herramienta interna de análisis financiero construida con datos reales de la empresa.
+
+Incluye:
+- Gastos fijos y estructura operativa.
+- Nómina administrativa y operativa.
+- Producto o servicio por producto/servicio.
+- Precio.
+- Costo.
+- Margen de contribución.
+- Punto de equilibrio individual.
+- Inventarios.
+- Costos variables.
+- Costos fijos.
+- Cantidad total necesaria a vender.
+- Deudas y sistemas de amortización.
+- Flujo de caja libre.
+- Evaluación de rentabilidad y viabilidad mediante TIR y VPN cuando aplique.
+
+
+===========================================================
+[TORRE_MODELOS_DE_SERVICIO: OFERTAS Y TICKETS]
+===========================================================
+
+ID-SERV-001: Diagnóstico de Rentabilidad Real
+Rol:
+Entrada / filtro.
+
+Qué incluye:
+Sesión de 60 a 90 minutos con datos básicos para identificar punto de equilibrio preliminar, riesgos, fugas y nivel de viabilidad.
+
+Ticket sugerido:
+$200 - $500 USD.
+
+Equivalente en Colombia:
+$700.000 - $1.800.000 COP.
+
+Nota estratégica:
+Debe usarse para convertir al programa completo. Puede descontarse si el cliente compra la consultoría de 90 días.
+
+
+ID-SERV-002: Arquitectura Financiera Empresarial
+Rol:
+Oferta núcleo.
+
+Qué incluye:
+Proceso de 90 días con guía de 30 días, recolección de información, modelo financiero, análisis estratégico, entrega y acompañamiento.
+
+Ticket sugerido:
+$2.000 - $3.500 USD como ticket inicial.
+
+Equivalente en Colombia:
+$8M - $14M COP según complejidad.
+
+Nota estratégica:
+Debe ser la oferta principal para llegar a USD 10K/mes con 3 a 5 clientes activos.
+
+
+ID-SERV-003: Arquitectura Financiera Premium
+Rol:
+Alta complejidad.
+
+Qué incluye:
+Servicio para empresas con mayor facturación, varias líneas, sedes, deuda, inventario o decisiones de inversión. Incluye mayor profundidad y más sesiones estratégicas.
+
+Ticket sugerido:
+$4.000 - $6.000 USD.
+
+Equivalente en Colombia:
+$16M - $24M COP.
+
+Nota estratégica:
+Ideal para clínicas, restaurantes con varias unidades, empresas familiares o servicios profesionales de alto ticket.
+
+
+ID-SERV-004: Acompañamiento de Implementación
+Rol:
+Continuidad mensual.
+
+Qué incluye:
+Seguimiento mensual posterior a la consultoría para revisar indicadores, decisiones, ajustes de precios, costos, flujo y ejecución.
+
+Ticket sugerido:
+$500 - $1.500 USD mensuales.
+
+Equivalente en Colombia:
+$2M - $6M COP mensuales.
+
+Nota estratégica:
+No debe venderse como soporte operativo, sino como dirección financiera externa supervisada.
+
+
+ID-SERV-005: Programa grupal / cohortes
+Rol:
+Escalabilidad futura.
+
+Qué incluye:
+Versión grupal basada en guía de 30 días, sesiones grupales y revisión limitada. Javier aparece en momentos clave.
+
+Ticket sugerido:
+$500 - $1.000 USD por empresa.
+
+Nota estratégica:
+No debe ser prioridad hasta validar bien la oferta núcleo y los diagnósticos.
+
+
+===========================================================
+[TORRE_FASES: PROCESO DEL SERVICIO NÚCLEO]
+===========================================================
+
+FASE 0: Evaluación y cierre
+Tiempo:
+Antes de iniciar.
+
+Objetivo:
+Validar si el cliente cumple criterios, recoger datos mínimos, estimar urgencia y cerrar alcance.
+
+Entregables:
+- Brief de diagnóstico.
+- Lista de información requerida.
+- Propuesta.
+- Contrato.
+
+Responsable:
+Javier lidera.
+
+
+FASE 1: Orden y recolección
+Tiempo:
+Días 1 al 30.
+
+Objetivo:
+Activar guía de 30 días, ordenar información, recoger ventas, costos, nómina, gastos, deudas e inventarios.
+
+Entregables:
+- Carpeta organizada.
+- Plantillas diligenciadas.
+- Información base para el modelo financiero.
+
+Responsable:
+Delegable con supervisión.
+
+
+FASE 2: Modelación financiera
+Tiempo:
+Días 31 al 50.
+
+Objetivo:
+Cargar datos, analizar líneas de negocio, costos, márgenes, punto de equilibrio, flujo y deuda.
+
+Entregables:
+- Modelo financiero construido.
+- Primeras alertas financieras.
+
+Responsable:
+Analista financiero + revisión de Javier.
+
+
+FASE 3: Lectura estratégica
+Tiempo:
+Días 51 al 70.
+
+Objetivo:
+Interpretar resultados y convertirlos en decisiones de precio, costos, productos, gastos, nómina, deuda e inversión.
+
+Entregables:
+- Informe ejecutivo.
+- Hallazgos.
+- Escenarios.
+- Recomendaciones.
+
+Responsable:
+Javier lidera.
+
+Nota:
+Esta fase representa una alta creación de valor.
+
+
+FASE 4: Entrega e implementación
+Tiempo:
+Días 71 al 90.
+
+Objetivo:
+Socializar resultados, ajustar con el empresario, priorizar decisiones y definir plan de acción.
+
+Entregables:
+- Sesión de entrega.
+- Plan de acción.
+- Tablero de seguimiento básico.
+
+Responsable:
+Javier + equipo de soporte.
+
+
+FASE 5: Continuidad opcional
+Tiempo:
+Posterior al proceso principal.
+
+Objetivo:
+Acompañar ejecución y revisar indicadores mensualmente.
+
+Entregables:
+- Seguimiento mensual.
+- Ajustes.
+- Control gerencial.
+
+Responsable:
+Modelo recurrente.
+
+
+===========================================================
+[TORRE_ENTREGABLES: RESULTADOS TANGIBLES DEL SERVICIO]
+===========================================================
+
+Entregables principales:
+1. Radiografía financiera de la empresa.
+2. Modelo financiero con ventas, costos, gastos, nómina, márgenes, punto de equilibrio y flujo.
+3. Análisis de rentabilidad por producto, servicio o línea de negocio.
+4. Mapa de fugas financieras: costos, gastos, inventario, nómina, descuentos, deuda o decisiones que drenan utilidad.
+5. Recomendaciones de precio, costos, estructura, inversión, deuda y crecimiento.
+6. Plan de acción priorizado para 30, 60 y 90 días.
+7. Sesión de explicación estratégica para que el empresario entienda el modelo y pueda decidir.
+8. Indicadores básicos de seguimiento para revisar la empresa sin depender solo de intuición.
+
+
+===========================================================
+[TORRE_RESULTADOS_CLIENTE: TRANSFORMACIÓN PERCIBIDA]
+===========================================================
+
+Resultado 1:
+Conoce su punto de equilibrio real.
+
+Descripción:
+Sabe cuánto necesita vender cada mes para cubrir costos, gastos, nómina, deudas y obligaciones.
+
+
+Resultado 2:
+Entiende si su empresa realmente es rentable.
+
+Descripción:
+Deja de guiarse por la sensación de “estamos vendiendo” y empieza a saber con números reales si su empresa es viable.
+
+
+Resultado 3:
+Identifica qué productos o servicios sí generan utilidad.
+
+Descripción:
+Descubre cuáles líneas sostienen la empresa, cuáles drenan rentabilidad y cuáles debe potenciar, ajustar o eliminar.
+
+
+Resultado 4:
+Detecta fugas de dinero y costos ocultos.
+
+Descripción:
+Identifica gastos, costos, inventarios, nómina, descuentos, deudas o decisiones internas que consumen utilidad.
+
+
+Resultado 5:
+Toma mejores decisiones de precio, inversión y crecimiento.
+
+Descripción:
+Evalúa si debe subir precios, contratar, invertir, endeudarse, abrir líneas o reestructurar antes de crecer.
+
+
+Resultado 6:
+Ordena la relación entre finanzas personales y empresariales.
+
+Descripción:
+Sabe cuánto puede retirar, cuánto debe quedarse en la empresa y cómo evitar que la caja personal afecte el negocio.
+
+
+Resultado 7:
+Recupera control, claridad y tranquilidad para dirigir.
+
+Descripción:
+Tiene una estructura financiera que le permite delegar mejor, revisar indicadores y dirigir con más estrategia.
+
+
+===========================================================
+[TORRE_PRICING: CRITERIO Y JUSTIFICACIÓN DEL TICKET]
+===========================================================
+
+Criterio central:
+El ticket no se justifica por horas de trabajo, sino por el costo de seguir tomando decisiones a ciegas.
+
+Justificación:
+Para un empresario que factura entre $70M y $200M COP mensuales, una fuga de 3% a 8% en margen, precios, costos, descuentos o inventario puede representar varios millones de pesos al mes. Corregir una sola fuga puede pagar la consultoría.
+
+Nivel 1: Ticket de entrada
+Rango sugerido:
+$200 - $500 USD.
+
+Uso estratégico:
+Diagnóstico pagado para filtrar y generar conciencia de pérdida.
+
+
+Nivel 2: Ticket inicial validado
+Rango sugerido:
+$2.000 - $3.500 USD.
+
+Uso estratégico:
+Oferta núcleo de 90 días para empresas con complejidad media.
+
+
+Nivel 3: Ticket premium
+Rango sugerido:
+$4.000 - $6.000 USD.
+
+Uso estratégico:
+Empresas con varias líneas, sedes, deuda, inventario o decisiones de expansión.
+
+
+Nivel 4: Continuidad mensual
+Rango sugerido:
+$500 - $1.500 USD mensuales.
+
+Uso estratégico:
+Acompañamiento posterior para sostener decisiones e indicadores.
+
+
+===========================================================
+[TORRE_ESCALABILIDAD: DELEGACIÓN Y ROLES INTERNOS]
+===========================================================
+
+Categoría: Delegable
+Actividades:
+- Recolección de información.
+- Organización de carpetas.
+- Revisión de plantillas.
+- Carga inicial de datos.
+- Seguimiento de tareas.
+- Agendamiento.
+- Recordatorios.
+
+Categoría: Semi-delegable
+Actividades:
+- Modelación financiera.
+- Depuración de información.
+- Análisis preliminar.
+- Elaboración del informe ejecutivo.
+
+Categoría: No delegable inicialmente
+Actividades:
+- Lectura estratégica final.
+- Explicación al empresario.
+- Definición de decisiones críticas.
+- Cierre comercial de clientes premium.
+
+Categoría: Delegable a futuro con entrenamiento
+Actividades:
+- Sesiones de soporte.
+- Explicación operativa del modelo.
+- Seguimiento mensual.
+- Revisión de indicadores básicos.
+
+
+===========================================================
+[TORRE_RUTA_COMERCIAL: ESTRATEGIA DE VENTA]
+===========================================================
+
+Ruta recomendada:
+1. Definir un segmento prioritario por ciclos de 60 a 90 días: clínicas, restaurantes o servicios profesionales, no todos a la vez.
+2. Usar el Diagnóstico de Rentabilidad Real como puerta de entrada pagada o bonificada contra el programa completo.
+3. Activar referidos estructurados con antiguos clientes, aliados, contadores, abogados, consultores, proveedores y empresarios conocidos.
+4. Construir alianzas con personas que ya atienden al cliente ideal, pero no resuelven su dirección financiera.
+5. Usar LinkedIn e internet como soporte de autoridad, no como motor dependiente de contenido diario.
+6. Realizar workshops cerrados de 8 a 15 empresarios por sector, enfocados en la pregunta: “¿Tu empresa vende o realmente gana?”.
+7. Convertir cada conversación en diagnóstico, cada diagnóstico en propuesta y cada propuesta en cierre o seguimiento estructurado.
+
+
+===========================================================
+[TORRE_MENSAJES_COMERCIALES: FRASES CLAVE]
+===========================================================
+
+Frases comerciales clave:
+1. “Vender más no siempre significa ganar más.”
+2. “Tu contador registra lo que pasó; tú necesitas números para decidir lo que sigue.”
+3. “Si no sabes tu punto de equilibrio, no estás dirigiendo: estás apostando.”
+4. “El producto que más vendes puede ser el que menos utilidad te deja.”
+5. “No toda inversión dentro de la empresa es crecimiento; algunas solo aumentan presión.”
+6. “No siempre eres controlador; a veces no puedes delegar porque tu empresa no tiene números que te den paz.”
+
+
+===========================================================
+[TORRE_DECISIONES: SIGUIENTES PASOS PARA CONVERTIRLO EN OFERTA VENDIBLE]
+===========================================================
+
+Decisiones recomendadas:
+1. Validar el nombre definitivo: Arquitectura Financiera Empresarial.
+2. Definir versión estándar y versión premium con alcances claros.
+3. Convertir el Diagnóstico de Rentabilidad Real en producto de entrada con guion, plantilla y criterios de cierre.
+4. Construir propuesta comercial en máximo 6 a 8 páginas, sin exceso técnico.
+5. Diseñar checklist de cliente apto / no apto.
+6. Diseñar guion de llamada: contexto, datos mínimos, hallazgo, costo de no actuar, propuesta y cierre.
+7. Crear tablero interno de seguimiento por cliente para que el proceso sea delegable.
+8. Documentar SOPs internos para recolección, carga, análisis, entrega y seguimiento.
+
+
+===========================================================
+[TORRE_PROTOCOLO: PREGUNTAS FRECUENTES]
+===========================================================
+
+P1: ¿Qué es Arquitectura Financiera Empresarial?
+R1: Es un sistema de diagnóstico, modelación financiera y acompañamiento estratégico que ayuda a empresarios que ya venden a entender si su empresa realmente es rentable, cuánto necesitan vender para sostenerla, dónde se fuga el dinero y qué decisiones deben tomar para crecer con estructura.
+
+P2: ¿Qué vende realmente este servicio?
+R2: No se vende solo un modelo financiero. Se vende una forma de leer la empresa en números reales para decidir mejor, recuperar rentabilidad y construir una estructura menos dependiente del dueño.
+
+P3: ¿Cuánto dura el proceso principal?
+R3: El proceso núcleo dura 90 días.
+
+P4: ¿Qué logra el empresario en los primeros 30 días?
+R4: En los primeros 30 días puede saber si su empresa es viable, cuánto debe vender para no perder dinero y si necesita crecer, ajustar o reestructurarse antes de seguir operando por intuición.
+
+P5: ¿A qué tipo de empresas está dirigido?
+R5: Está dirigido a empresas que ya venden, tienen equipo, clientes, costos, gastos fijos y presión mensual, pero no cuentan con una dirección financiera real. Aplica especialmente para clínicas, restaurantes, servicios profesionales, empresas con inventario, nómina y costos variables.
+
+P6: ¿Cuál es el rango de facturación ideal del cliente?
+R6: El rango ideal está entre $50M y $300M COP mensuales. El rango más atractivo para iniciar está entre $70M y $200M COP mensuales.
+
+P7: ¿Cuál es el principal dolor que resuelve?
+R7: El principal dolor es que el empresario vende, pero no sabe realmente cuánto gana ni qué decisiones tomar para crecer con rentabilidad.
+
+P8: ¿Qué incluye el servicio núcleo?
+R8: Incluye guía de 30 días, recolección de información, modelo financiero, análisis estratégico, entrega de resultados y acompañamiento para definir decisiones financieras concretas.
+
+P9: ¿Qué entregables recibe el cliente?
+R9: Recibe radiografía financiera, modelo financiero, análisis de rentabilidad por producto o servicio, mapa de fugas financieras, recomendaciones estratégicas, plan de acción para 30, 60 y 90 días, sesión de explicación estratégica e indicadores básicos de seguimiento.
+
+P10: ¿Cuál es el ticket sugerido para la oferta núcleo?
+R10: El ticket sugerido para Arquitectura Financiera Empresarial es de $2.000 a $3.500 USD, o entre $8M y $14M COP en Colombia, según la complejidad.
+
+P11: ¿Existe una versión premium?
+R11: Sí. La Arquitectura Financiera Premium está dirigida a empresas con mayor facturación, varias líneas, sedes, deuda, inventario o decisiones de inversión. Su ticket sugerido es de $4.000 a $6.000 USD o entre $16M y $24M COP.
+
+P12: ¿Existe un diagnóstico de entrada?
+R12: Sí. El Diagnóstico de Rentabilidad Real funciona como entrada o filtro. Es una sesión de 60 a 90 minutos con datos básicos para identificar punto de equilibrio preliminar, riesgos, fugas y nivel de viabilidad.
+
+P13: ¿Cuánto cuesta el Diagnóstico de Rentabilidad Real?
+R13: El ticket sugerido es de $200 a $500 USD, o entre $700.000 y $1.800.000 COP. Puede descontarse si el cliente compra la consultoría de 90 días.
+
+P14: ¿Hay acompañamiento posterior?
+R14: Sí. Existe un Acompañamiento de Implementación mensual para revisar indicadores, decisiones, ajustes de precios, costos, flujo y ejecución. Su ticket sugerido es de $500 a $1.500 USD mensuales o entre $2M y $6M COP mensuales.
+
+P15: ¿Qué problemas madre resuelve la consultoría?
+R15: Resuelve tres problemas madre: claridad financiera, estructura de rentabilidad y libertad del empresario.
+
+P16: ¿Qué significa claridad financiera?
+R16: Significa que el empresario deja de tomar decisiones a ciegas y empieza a entender cuánto gana, cuánto necesita vender, cuál es su punto de equilibrio y qué tan viable es su empresa.
+
+P17: ¿Qué significa estructura de rentabilidad?
+R17: Significa revisar si los costos, gastos, precios, nómina, inventarios y deuda permiten conservar utilidad o si están drenando la rentabilidad de la empresa.
+
+P18: ¿Qué significa libertad del empresario?
+R18: Significa construir una empresa menos dependiente del dueño, con números que permitan delegar, decidir y dirigir con más estrategia.
+
+P19: ¿Por qué se justifica el valor del servicio?
+R19: El valor no se justifica por horas de trabajo, sino por el costo de seguir tomando decisiones a ciegas. Una fuga de 3% a 8% en margen, precios, costos, descuentos o inventario puede representar varios millones de pesos al mes para una empresa que factura entre $70M y $200M COP.
+
+P20: ¿Qué frase resume el valor del servicio?
+R20: “Si no sabes tu punto de equilibrio, no estás dirigiendo: estás apostando.”
